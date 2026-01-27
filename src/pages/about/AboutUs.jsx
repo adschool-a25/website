@@ -16,7 +16,7 @@ const AboutUs = () => {
 
       <Drape />
 
-      <FashionWithPurpose />
+      {/* <FashionWithPurpose /> */}
 
     </>
   );

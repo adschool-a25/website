@@ -6,7 +6,7 @@ export function useScrollToEnquiry() {
 
   function scrollToEnquiry() {
     if (location.pathname !== '/') {
-      navigate('/', { state: { scrollToEnquiry: true } });
+      navigate('/?scroll=enquiry', { state: { scrollToEnquiry: true } });
     } else {
       const element = document.getElementById('enquiry');
       if (element) element.scrollIntoView({ behavior: 'smooth' });

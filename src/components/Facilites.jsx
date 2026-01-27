@@ -2,9 +2,9 @@ import React from 'react';
 
 export default function Facilites() {
   return (
-    <section className="bg-[#f0eee0] py-20">
+    <section id="facilities" className="bg-[#f0eee0] py-20">
       {/* Section Title */}
-      <h2 className='text-7xl font-extrabold font-cormorant md:text-7xl text-center text-[#5b2a59] mb-16'>
+      <h2 className='text-5xl font-extrabold font-cormorant md:text-7xl text-center text-[#5b2a59] mb-16'>
         Facilities
       </h2>
 
@@ -18,7 +18,7 @@ export default function Facilites() {
             alt="Equipped Classrooms" 
             className="w-[400px] sm:w-[350px] mb-4 object-contain rounded-2xl transition-transform duration-500 hover:scale-105"
           />
-          <p className="italic font-bold font-cormorant md:text-3xl sm:text-2xl text-[#5b2a59]">
+          <p className="italic font-bold font-cormorant md:text-3xl text-2xl text-[#5b2a59]">
             Equipped Classrooms
           </p>
         </div>
@@ -30,7 +30,7 @@ export default function Facilites() {
             alt="Draping Lab" 
             className="w-[400px] sm:w-[350px] mb-4 object-contain rounded-2xl transition-transform duration-500 hover:scale-105"
           />
-          <p className="italic font-bold font-cormorant md:text-3xl sm:text-2xl text-[#5b2a59]">
+          <p className="italic font-bold font-cormorant md:text-3xl text-2xl text-[#5b2a59]">
             Draping Lab
           </p>
         </div>
@@ -42,7 +42,7 @@ export default function Facilites() {
             alt="Sewing Lab" 
             className="w-[400px] sm:w-[350px] mb-4 object-contain rounded-2xl transition-transform duration-500 hover:scale-105"
           />
-          <p className="italic font-bold font-cormorant md:text-3xl sm:text-2xl text-[#5b2a59]">
+          <p className="italic font-bold font-cormorant md:text-3xl text-2xl text-[#5b2a59]">
             Sewing Lab
           </p>
         </div>
@@ -50,11 +50,11 @@ export default function Facilites() {
         {/* Facility 4 */}
         <div className="flex flex-col items-center text-center">
           <img 
-            src='./facilities4.webp' 
+            src='./facilities4 new.webp' 
             alt="Digital Lab" 
             className="w-[400px] sm:w-[350px] mb-4 object-contain rounded-2xl transition-transform duration-500 hover:scale-105"
           />
-          <p className="italic font-bold font-cormorant md:text-3xl sm:text-2xl text-[#5b2a59]">
+          <p className="italic font-bold font-cormorant md:text-3xl text-2xl text-[#5b2a59]">
             Digital Lab
           </p>
         </div>

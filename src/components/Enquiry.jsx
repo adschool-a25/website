@@ -58,13 +58,13 @@ export default function Enquiry() {
   };
 
   return (
-    <section className="py-24 bg-[#f0eee0]">
+    <section id="enquiry" className="py-15 bg-[#f0eee0]" >
       <div className="max-w-[1500px] mx-auto px-6">
         <div className="bg-[#e7c1aa] rounded-[2rem] md:rounded-[4rem] p-6 md:p-12 flex flex-col lg:flex-row justify-between items-center gap-8 md:gap-12 min-h-auto lg:min-h-[650px]">
           
           {/* Left Text */}
           <div className="text-center lg:text-left flex-1 px-2 mb-6 lg:mb-0">
-            <h3 className="font-extrabold font-cormorant text-3xl md:text-4xl lg:text-7xl text-[#5a2d4b] mb-6">
+            <h3 className="font-extrabold font-cormorant text-5xl md:text-4xl lg:text-7xl text-[#5a2d4b] mb-6">
               Enquire Now
             </h3>
             <h2 className="font-bold font-cormorant text-2xl md:text-3xl lg:text-5xl text-[#5a2d4b] leading-snug">
@@ -117,8 +117,15 @@ export default function Enquiry() {
                 onChange={(e) => setFormData({ ...formData, course: e.target.value })}
               >
                 <option value="" disabled>Select Course *</option>
-                <option value="Fashion Design">Training on Fashion Design (3-Months)</option>
+                <option value="Fashion Design">Training on Fashion Design (5-Months)</option>
                 <option value="Tailoring">Training on Tailoring (5-Months)</option>
+                <option value="Kids with Special needs">Kids with Special needs</option>
+                <option value="Basic Fashion & sewing"> Basic Fashion & Sewing (Short Term Course)</option>
+                <option value="Kid's dress making"> Kids’ Dress Making (Short Term Course)</option>
+                <option value="Kurti Making">Kurti Making (Short Term Course)</option>
+                <option value="Pants Making"> Pants Making (Short Term Course)</option>
+                <option value="Anarkali / Maxi Dress">Anarkali / Maxi Dress (Short Term Course)</option>
+                <option value="Designer Blouses">Designer Blouses (Short Term Course)</option>
               </select>
 
               <textarea

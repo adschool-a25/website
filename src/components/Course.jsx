@@ -6,42 +6,48 @@ import { useNavigate } from 'react-router-dom';
 export default function Center() {
   const navigate = useNavigate();
 
-  const navigateToCourses = () => navigate('/courses');
+  const navigateToTailoring = () => {
+    navigate('/courses?scroll=tailoring', { state: { scrollToCourse: 'tailoring' } });
+  };
+
+  const navigateToFashionDesigning = () => {
+    navigate('/courses?scroll=fashion', { state: { scrollToCourse: 'fashion' } });
+  };
 
   return (
     <section className="pt-10 bg-[#f0eee0]">
       {/* Title */}
       <div className="text-center mb-12">
-        <h2 className="text-7xl md:text-4xl lg:text-7xl text-[#4b284b] font-extrabold font-cormorant">
+        <h2 className="text-5xl md:text-4xl lg:text-7xl text-[#4b284b] font-extrabold font-cormorant">
           Our Courses
         </h2>
       </div>
 
       {/* Images Grid */}
       <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-16 px-6">
-        {/* Left Image */}
+        {/* Left Image - Tailoring */}
         <div className="flex justify-center md:justify-start overflow-hidden rounded-2xl">
           <button
-            onClick={navigateToCourses}
+            onClick={navigateToTailoring}
             className="focus:outline-none bg-transparent p-0"
           >
             <img
-              src={Learn1}
-              alt="Left"
+              src="./5MONTH.webp"
+              alt="Tailoring Course"
               className="w-full h-auto rounded-2xl animate-float bg-[#f0eee0]"
             />
           </button>
         </div>
 
-        {/* Right Image */}
+        {/* Right Image - Fashion Designing */}
         <div className="flex justify-center md:justify-end overflow-hidden rounded-2xl">
           <button
-            onClick={navigateToCourses}
+            onClick={navigateToFashionDesigning}
             className="focus:outline-none bg-transparent p-0"
           >
             <img
-              src={Learn2}
-              alt="Right"
+              src="./3MONTH.webp"
+              alt="Fashion Designing Course"
               className="w-full h-auto rounded-2xl animate-float delay-200 bg-[#f0eee0]"
             />
           </button>

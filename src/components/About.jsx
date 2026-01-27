@@ -2,7 +2,7 @@ import React from "react";
 
 export default function About() {
   return (
-    <section className="relative w-full flex flex-col items-center bg-[#f0eee0] py-16">
+    <section className="relative w-full flex flex-col items-center bg-[#f0eee0] py-10">
       {/* Top Center Main Image */}
       <img
         src="./about top.png"
@@ -17,13 +17,13 @@ export default function About() {
             About
           </h2><br/>
          <p
-  className="italic font-medium font-cormorant text-center text-base sm:text-lg md:text-2xl lg:text-3xl mb-6"
+  className="italic font-medium font-cormorant text-center text-base text-xl md:text-2xl lg:text-3xl mb-6"
   style={{ color: "#5a2d4b" }}
 >
             Fashion isn’t only for models or magazines. It begins with the courage to cut your own fabric.
           </p><br/>
           <p
-  className="italic font-bold font-cormorant text-center text-base sm:text-lg md:text-2xl lg:text-3xl mb-6"
+  className="italic font-bold font-cormorant text-center text-base text-xl md:text-2xl lg:text-3xl mb-6"
   style={{ color: "#5a2d4b" }}
 >
             Our studios feel like a sketchbook brought to life full of fabric, color, and ideas. With kind mentors, practical training, and a creative community, you’ll learn to transform your imagination into real fashion pieces. At AD School of Fashion, we open our doors to dreamers of every age.

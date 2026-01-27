@@ -12,18 +12,18 @@ const contactDetails = [
   {
     icon: <MapPin size={28} className="text-[#5a2d4b]" />,
     title: 'School Location',
-    lines: ['Plot No: 110 & 111, Burma Colony,', 'Perungudi, Chennai - 600096'],
-    link: 'https://www.google.co.in/maps/place/%26111,+aphrodites+drape,+Plot+No.110,+Burma+Colony,+Thiruvalluvar+Nagar,+Perungudi,+Chennai,+Tamil+Nadu+600096/@12.961131,80.2464239,17z/data=!4m6!3m5!1s0x3a525d10eb0fe07b:0x26e0cc6d7d4ab0d8!8m2!3d12.961131!4d80.2464239!16s%2Fg%2F11gbxbrt22?hl=en&g_ep=Eg1tbF8yMDI1MDkyNF8wIOC7DCoASAJQAA%3D%3D'
+    lines: ['5/542,  Rajiv Gandhi Salai, Burma Colony,', 'Perungudi, OMR, Chennai - 600096'],
+    link: 'https://www.google.co.in/maps/place/Mirae+Asset+Sharekhan/@12.9618917,80.2436463,17z/data=!3m1!4b1!4m6!3m5!1s0x3a525c5887ab3333:0xd4281f4198c70ec8!8m2!3d12.9618917!4d80.2462212!16s%2Fg%2F11bt_gnpyw?hl=en&entry=ttu&g_ep=EgoyMDI1MTIwOS4wIKXMDSoASAFQAw%3D%3D'
   },
   {
     icon: <Phone size={28} className="text-[#5a2d4b]" />,
     title: 'Phone / WhatsApp',
-    lines: ['+91 90872 07878', '+91 90871 07878'],
+    lines: ['+91 90871 07878'],
   },
   {
     icon: <Mail size={28} className="text-[#5a2d4b]" />,
     title: 'Email',
-    lines: ['aphroditesdrape@gmail.com','adsoft78@gmail.com'],
+    lines: ['aphroditesdrape@gmail.com','adsof78@gmail.com'],
   },
 ];
 const ContactCard = ({ icon, title, lines, link }) => {
@@ -59,7 +59,7 @@ const Contact = () => {
   <h2 className="text-3xl sm:text-4xl md:text-7xl lg:text-7xl font-cormorant font-bold text-[#5a2d4b] mb-4">
     Contact AD School of Fashion
   </h2>
-  <p className="max-w-3xl mx-auto text-3xl text-[#5a2d4b] font-cormorant">
+  <p className="max-w-3xl mx-auto text-2xl text-[#5a2d4b] font-cormorant">
     Have a question about our custom bridal wear, maternity fashion, kids' designer outfits, uniform designing, or image consulting services? Our team is here to help you.
   </p>
 </div>

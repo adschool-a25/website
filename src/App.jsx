@@ -16,21 +16,31 @@ import ScrollToTop from './components/Scrolltotop';
 import Fashion from "./components/Fashion";
 import Contact from "./pages/Contactus/Contact";
 import { Gallery } from "./pages/galary/Gallery";
+import Kids from "./pages/kids/Kids";
+import Our from "./components/Our";
 
 const Home = () => {
   const location = useLocation();
 
   useEffect(() => {
-    if (location.state?.scrollToEnquiry) {
-      const element = document.getElementById('enquiry');
-      if (element) element.scrollIntoView({ behavior: 'smooth' });
-      // Clear state after scrolling so it doesn't trigger again
-      window.history.replaceState({}, document.title);
+    // Check both state and query parameter for scroll trigger
+    const shouldScroll = location.state?.scrollToEnquiry || new URLSearchParams(location.search).get('scroll') === 'enquiry';
+    
+    if (shouldScroll) {
+      // Delay to ensure element is fully rendered
+      const timer = setTimeout(() => {
+        const element = document.getElementById('enquiry');
+        if (element) element.scrollIntoView({ behavior: 'smooth' });
+      }, 100);
+      
+      // Clear state and query params after scrolling
+      window.history.replaceState({}, document.title, window.location.pathname);
+      return () => clearTimeout(timer);
     } else {
       // Scroll to top on normal navigation
       window.scrollTo({ top: 0, behavior: 'auto' });
     }
-  }, [location.state]);
+  }, [location.state, location.search]);
 
   return (
     <>
@@ -45,8 +55,9 @@ const Home = () => {
       </section>
       
       <Facilites />
+      <Our />
       {/* <Fashion /> */}
-      {/* <Galary /> */}
+      <Galary />
       
     </>
   );
@@ -56,7 +67,7 @@ function App() {
   return (
     <>
       <Navbar />
-      <div className="pt-20 md:pt-24">
+      <div className="pt-0 md:pt-24">
       <ScrollToTop>
         <Routes>
           <Route path="/" element={<Home />} />
@@ -65,6 +76,7 @@ function App() {
           <Route path="/enquiry" element={<Enquiry />} />
           <Route path="/contact" element={<Contact />} />
           <Route path="/gallery" element={<Gallery/>} />
+          <Route path="/kids" element={<Kids/>} />
         </Routes>
       </ScrollToTop>
       </div>

@@ -14,24 +14,24 @@ const MissionVision = () => {
   Drape’N’Silk
 </h2>
 <p
-  className="italic font-medium font-cormorant text-center text-base sm:text-lg md:text-2xl mb-6"
+  className="italic font-medium font-cormorant text-center text-base text-xl md:text-3xl mb-6"
   style={{ color: "#5a2d4b" }}
 >
   While we nurtured new beginnings, we also wanted to honor an old legacy. That’s how Drape’N’Silk came into being.
 </p>
 <br />
 <p
-  className="italic font-bold font-cormorant text-center text-base sm:text-lg md:text-2xl mb-6"
+  className="italic font-bold font-cormorant text-center text-base text-xl md:text-3xl mb-6"
   style={{ color: "#5a2d4b" }}
 >
-  For us, a saree isn’t just six yards of silk. It’s heritage. It’s culture. It’s a story passed down through generations.
+  To us, sarees are not fashion. They are heritage, culture, and legacy.
 </p>
 <br />
 <p
-  className="font-medium font-cormorant text-center text-base sm:text-lg md:text-2xl mb-6"
+  className="font-medium font-cormorant text-center text-base text-xl md:text-3xl mb-6"
   style={{ color: "#5a2d4b" }}
 >
-  From our unit in Kanchipuram, artisans weave pure mulberry silk sarees by hand, just the way their ancestors did. Each saree takes hours, sometimes days — but the result is timeless. And as much as we celebrate the fabric, we celebrate the hands behind it. By supporting weaving communities with fair wages, training, and opportunities, we keep this heritage alive and thriving.
+  Artisans weave pure mulberry silk sarees by hand, just the way their ancestors did. Each saree takes some days, sometimes months — but the result is timeless. And as much as we celebrate the fabric, we celebrate the hands behind it. By supporting weaving communities with fair wages, training, and opportunities, we keep this heritage alive and thriving.
 </p>
 
 

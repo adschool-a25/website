@@ -3,7 +3,7 @@ import React from "react";
 const MissionVision = () => {
   return (
    <section
-  className="relative py-10 px-6 md:px-12 bg-cover bg-center bg-[#f0eee0] overflow-x-hidden"
+  className="relative py-10 px-6 md:px-12 md:py-20 bg-cover bg-center bg-[#f0eee0] overflow-x-hidden"
 >
       {/* Decorative Images */}
       <img
@@ -18,19 +18,19 @@ const MissionVision = () => {
     Opening Doors with AD School of Fashion
   </h2>
   <p
-    className="italic font-medium font-cormorant text-center text-base sm:text-lg md:text-2xl mb-3"
+    className="italic font-medium font-cormorant text-center text-base text-xl md:text-3xl mb-3"
     style={{ color: "#5a2d4b" }}
   >
     As we grew, we saw something beautiful: people didn’t just want to wear fashion, they wanted to learn it.
   </p><br />
   <p
-    className="italic font-bold font-cormorant text-center text-base sm:text-lg md:text-2xl mb-3"
+    className="italic font-bold font-cormorant text-center text-base text-xl md:text-3xl mb-3"
     style={{ color: "#5a2d4b" }}
   >
     That’s how AD School of Fashion was born.
   </p><br />
   <p
-    className="font-medium font-cormorant text-center text-base sm:text-lg md:text-2xl"
+    className="font-medium font-cormorant text-center text-base text-xl md:text-3xl"
     style={{ color: "#5a2d4b" }}
   >
     We built the school for dreamers of all kinds; the 12-year-old sketching gowns in her notebook, the homemaker eager to try something new, the professional looking for a second career.<br />
