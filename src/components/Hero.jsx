@@ -1,12 +1,12 @@
 import React from "react";
-import { useScrollToEnquiry } from './UseScrollToEnquiry';
+import { useScrollToEnquiry } from './useScrollToEnquiry';
 
 export default function Hero() {
   const scrollToEnquiry = useScrollToEnquiry();
 
   return (
     <section className="relative min-h-[120vh] md:min-h-[800px] w-full overflow-x-hidden overflow-y-hidden bg-[#f0eee0] flex flex-col md:flex-row items-center justify-center pt-[100px] md:pt-[50px]">
-      
+
       {/* Left Content */}
       <div className="relative z-10 flex-[3] flex flex-col justify-center items-center md:items-start px-10 sm:px-8 md:px-10 lg:pl-32 xl:pl-40 2xl:pl-50 pr-10 h-auto md:h-full">
         <div className="w-full">
